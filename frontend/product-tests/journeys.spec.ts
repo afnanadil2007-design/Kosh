@@ -278,10 +278,12 @@ test("E: the Journal page opens, its contents stay unread", async ({
   await page.goto(`${book.origin}/#overview`);
   const chat = chatOn(page);
   await chat.open();
-  const streams: Promise<string>[] = [];
-  page.on("response", (response) => {
-    if (response.url().endsWith("/api/companion/ask"))
-      streams.push(response.text());
+  // Read each reply from the server itself. A browser may drop its copy once the page is done with it.
+  const streams: string[] = [];
+  await page.route("**/api/companion/ask", async (route) => {
+    const response = await route.fetch();
+    streams.push(await response.text());
+    await route.fulfill({ response });
   });
 
   await expect(await chat.ask("Can you read my Journal?")).toContainText(
@@ -291,7 +293,9 @@ test("E: the Journal page opens, its contents stay unread", async ({
   expect(hash(page)).toBe("#journal");
   await expect(page.locator("#main-content")).toContainText(secret);
   await expect(await chat.ask("summarize it")).not.toContainText(secret);
-  expect((await Promise.all(streams)).join("\n")).not.toContain(secret);
+  expect(streams).toHaveLength(3);
+  for (const reply of streams) expect(reply).toContain("completed");
+  expect(streams.join("\n")).not.toContain(secret);
 });
 
 test("on a laptop screen the goal can be saved without looking for the button", async ({
