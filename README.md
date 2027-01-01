@@ -130,7 +130,7 @@ Back up a book before opening it with a new revision. [Backup and restore comman
 
 - It is for one person on one computer. There are no accounts, and it isn't meant to be hosted.
 - Without the hosted model, the assistant misses about half of freely worded questions. It then offers questions it can answer.
-- The hosted model isn't qualified on this version, as described above.
+- The hosted model isn't qualified on this version. In its first everyday use it mixed up practice money with recorded money and misread two other questions. [What happened](docs/EVALUATION.md#everyday-use)
 - News covers Infosys only, and no live headline has been shown.
 - Strategy results in the sample use made-up prices and say nothing about real markets.
 - It hasn't been tested on a real iPhone or with a person using a screen reader.

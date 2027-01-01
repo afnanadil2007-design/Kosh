@@ -282,8 +282,17 @@ only with recorded replies.
 ### Everyday use
 
 On 1 January 2027 the owner turned hosted AI on in Settings and recorded a demonstration with this version.
-Kosh sent nine requests and all nine completed, taking 0.56 to 8.37 s with a median of 0.89 s. Nobody scored
-the answers, so this shows that the connection works and says nothing about quality.
+Kosh sent nine requests and all nine completed, taking 0.56 to 8.37 s with a median of 0.89 s. So the
+connection works. The answers weren't scored formally, but reading them shows real faults:
+
+- Asked about Paper Practice, the model twice described the recorded ₹2,35,000 as the practice account. It
+  said five practice units were now part of that total. They aren't.
+- Asked why a goal path ends where it does, it explained the difference between equity and gold funds,
+  which was the question before.
+- Asked what the current document says, it explained how to add records.
+
+The figures shown were right each time. The checks compare figures with the facts, so they can't catch a
+right figure in a wrong explanation. None of this is repaired, because development has ended.
 
 News was turned on as well. Three checks returned no listing of Infosys that Kosh could verify, so it
 showed no headline and gave the reason.
