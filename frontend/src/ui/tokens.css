@@ -1,0 +1,209 @@
+/* Inter 4 (SIL OFL 1.1). Its Latin file has no rupee sign, so that one glyph has its own file. */
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter-latin-variable.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/inter-rupee-variable.woff2") format("woff2");
+  unicode-range: U+20B9;
+}
+/* Prismatic Ledger. One set of roles, two themes. DESIGN.md says what each colour may mean.
+   Names ending in "ink" are for text, and reach 4.5:1 on every surface. */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #0b1020;
+  --s1: #141c2c;
+  --s1-lit: #182236;
+  --s2: #1a2437;
+  --s3: #222e45;
+  --raised: #344260;
+  --edge:
+    inset 0 1px 0 rgb(236 242 255 / 0.055), 0 22px 48px -34px rgb(2 5 14 / 0.95);
+  --ink: #ecf2ff;
+  --ink-2: #b3bfd4;
+  --ink-3: #95a3bd;
+  --line: rgb(152 176 220 / 0.13);
+  --line-2: rgb(152 176 220 / 0.24);
+  --control: #6b7c99;
+  --track: #344260;
+  /* Jade: the main action, and what is recorded. */
+  --accent: #38e0b2;
+  --accent-hover: #5beac4;
+  --accent-ink: #38e0b2;
+  --on-accent: #04241b;
+  --accent-soft: rgb(56 224 178 / 0.12);
+  --accent-line: rgb(56 224 178 / 0.42);
+  /* Indigo: Kosh AI, what is selected, and anything projected or tried out. */
+  --plan: #818cff;
+  --plan-hover: #98a1ff;
+  --plan-ink: #a3aaff;
+  --on-plan: #0b1020;
+  --plan-soft: rgb(129 140 255 / 0.16);
+  --plan-line: rgb(129 140 255 / 0.46);
+  /* Amber: gold, a goal's target, and what needs attention. */
+  --amber: #ffc46b;
+  --amber-ink: #ffc46b;
+  --amber-soft: rgb(255 196 107 / 0.12);
+  --amber-line: rgb(255 196 107 / 0.42);
+  /* Sky: cash, documents, news and other sources. */
+  --sky: #50c9fc;
+  --sky-ink: #50c9fc;
+  --sky-soft: rgb(80 201 252 / 0.12);
+  --sky-line: rgb(80 201 252 / 0.4);
+  --neg: #f98c9d;
+  --pos: #38e0b2;
+  --glass: rgb(20 30 48 / 0.8);
+  --glass-solid: #162034;
+  --rim: rgb(204 220 255 / 0.14);
+  --specular: inset 0 1px 0 rgb(236 242 255 / 0.09);
+  --lift: 0 28px 70px -28px rgb(2 5 14 / 0.95), 0 2px 10px rgb(2 5 14 / 0.4);
+  --scrim: rgb(5 8 18 / 0.62);
+  --ambient:
+    radial-gradient(
+      46rem 30rem at 24% -10rem,
+      rgb(129 140 255 / 0.17),
+      transparent 70%
+    ),
+    radial-gradient(
+      44rem 30rem at 92% -6rem,
+      rgb(80 201 252 / 0.1),
+      transparent 70%
+    ),
+    radial-gradient(
+      50rem 34rem at 74% 112%,
+      rgb(56 224 178 / 0.075),
+      transparent 70%
+    );
+  /* Holdings. Checked in this order for lightness, chroma, contrast and colour blindness. */
+  --c1: #1fa883;
+  --c2: #7a80f0;
+  --c3: #e06c5a;
+  --c4: #a66be0;
+  --c-gold: #c98f2e;
+  --c-cash: #3b9fdb;
+  --c-other: #7d8ba5;
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --canvas: #f2f5fb;
+  --s1: #ffffff;
+  --s1-lit: #ffffff;
+  --s2: #f5f7fc;
+  --s3: #e8edf7;
+  --raised: #ffffff;
+  --edge:
+    inset 0 1px 0 rgb(255 255 255 / 0.9), 0 1px 2px rgb(37 55 92 / 0.05),
+    0 20px 40px -32px rgb(37 55 92 / 0.34);
+  --ink: #17233a;
+  --ink-2: #46556d;
+  --ink-3: #56647c;
+  --line: #dce4f1;
+  --line-2: #c6d2e5;
+  --control: #7787a1;
+  --track: #cdd7e8;
+  --accent: #087f68;
+  --accent-hover: #066b57;
+  --accent-ink: #066b57;
+  --on-accent: #ffffff;
+  --accent-soft: rgb(8 127 104 / 0.09);
+  --accent-line: rgb(8 127 104 / 0.4);
+  --plan: #4344d5;
+  --plan-hover: #3536b8;
+  --plan-ink: #4344d5;
+  --on-plan: #ffffff;
+  --plan-soft: rgb(67 68 213 / 0.08);
+  --plan-line: rgb(67 68 213 / 0.36);
+  --amber: #b97a10;
+  --amber-ink: #8a5200;
+  --amber-soft: rgb(194 122 0 / 0.12);
+  --amber-line: rgb(146 87 0 / 0.42);
+  --sky: #1266a2;
+  --sky-ink: #1266a2;
+  --sky-soft: rgb(18 102 162 / 0.09);
+  --sky-line: rgb(18 102 162 / 0.36);
+  --neg: #b42343;
+  --pos: #066b57;
+  --glass: rgb(255 255 255 / 0.78);
+  --glass-solid: #fbfcff;
+  --rim: rgb(255 255 255 / 0.9);
+  --specular: inset 0 1px 0 rgb(255 255 255 / 0.95);
+  --lift:
+    0 26px 60px -30px rgb(37 55 92 / 0.45), 0 2px 10px rgb(37 55 92 / 0.08);
+  --scrim: rgb(35 48 78 / 0.34);
+  --ambient:
+    radial-gradient(
+      46rem 30rem at 24% -10rem,
+      rgb(99 102 241 / 0.15),
+      transparent 70%
+    ),
+    radial-gradient(
+      44rem 30rem at 92% -6rem,
+      rgb(56 170 230 / 0.15),
+      transparent 70%
+    ),
+    radial-gradient(
+      50rem 34rem at 74% 112%,
+      rgb(20 170 135 / 0.1),
+      transparent 70%
+    );
+  --c1: #0f9a7c;
+  --c2: #5558e0;
+  --c3: #d0533f;
+  --c4: #9a48c9;
+  --c-gold: #b97a10;
+  --c-cash: #2b86c9;
+  --c-other: #75839c;
+}
+:root {
+  --r-s: 8px;
+  --r-m: 12px;
+  --r-l: 18px;
+  --fast: 140ms;
+  --mid: 220ms;
+  --slow: 320ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --blur: blur(14px) saturate(130%);
+  --sans: Inter, ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-contrast: more) {
+  :root {
+    --line: var(--control);
+    --line-2: var(--control);
+    --ink-3: var(--ink-2);
+    --glass: var(--glass-solid);
+    --blur: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass: var(--glass-solid);
+    --ambient: none;
+    --blur: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fast: 0.01ms;
+    --mid: 0.01ms;
+    --slow: 0.01ms;
+  }
+}
+/* Without blur, whatever scrolls behind glass would show through it as noise. */
+/* Firefox doesn't always draw the blur, and sharp text behind a title can't be read. */
+@supports (-moz-appearance: none) {
+  :root {
+    --glass: var(--glass-solid);
+  }
+}
+@supports not (backdrop-filter: blur(1px)) {
+  :root {
+    --glass: var(--glass-solid);
+    --blur: none;
+  }
+}

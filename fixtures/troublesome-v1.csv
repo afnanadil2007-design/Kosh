@@ -1,0 +1,6 @@
+version,event_id,date,type,instrument,quantity,amount,fee,currency,basis,corrects
+kosh-statement-v1,missing-basis,2026-10-23,opening_holding,KOSH-UNPRICED,7,,0,INR,,
+kosh-statement-v1,ambiguous,2026-10-23,purchase,UNKNOWN,1,500,0,INR,,
+kosh-statement-v1,fx,2026-10-23,deposit,,,100,0,USD,,
+kosh-statement-v1,action,2026-10-23,split,KOSH-EQUITY,2,,0,INR,,
+kosh-statement-v1,bad-amount,2026-10-23,deposit,,,NaN,0,INR,,

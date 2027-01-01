@@ -1,0 +1,672 @@
+{
+ "version": "kosh-assistant-3",
+ "partition": "holdout",
+ "authorship": "Written after the improved code was committed and before any of these were asked, by the assistant that wrote the code. It is not an independent user study.",
+ "cases": [
+  {
+   "id": "m01",
+   "covers": "A",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "bring up the strategy thing",
+     "expect": {
+      "route": "lab"
+     }
+    },
+    {
+     "ask": "im lost, what goes on here",
+     "expect": {
+      "asks": false,
+      "says": [
+       "things you can do|test|rule"
+      ]
+     }
+    },
+    {
+     "ask": "ok back home",
+     "expect": {
+      "route": "overview"
+     }
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "covers": "A",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "can we go look at explore",
+     "expect": {
+      "route": "scenario"
+     }
+    },
+    {
+     "ask": "return me to where i was before",
+     "expect": {
+      "route": "overview"
+     }
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "covers": "A",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "i have a csv from zerodha, what now",
+     "expect": {
+      "asks": false,
+      "says": [
+       "Sources|CSV|statement"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "covers": "A",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "get me to the setings page",
+     "expect": {
+      "route": "profile"
+     }
+    },
+    {
+     "ask": "and my journal after that",
+     "expect": {
+      "route": "journal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "covers": "B",
+   "book": "regular",
+   "start": "scenario",
+   "steps": [
+    {
+     "ask": "what is the purpose of this",
+     "expect": {
+      "asks": false,
+      "says": [
+       "things you can do|what.if|price"
+      ]
+     }
+    },
+    {
+     "ask": "sorry that made no sense to me",
+     "expect": {
+      "asks": false
+     }
+    },
+    {
+     "ask": "could you do one with actual rupees",
+     "expect": {
+      "asks": false,
+      "says": [
+       "₹"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "covers": "B",
+   "book": "regular",
+   "start": "scenario",
+   "steps": [
+    {
+     "ask": "pretend a share loses a fifth of its value",
+     "expect": {
+      "asks": false,
+      "says": [
+       "20%",
+       "₹"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "covers": "C",
+   "book": "beginner",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "infosys tanks by 15 percent, whats left",
+     "expect": {
+      "says": [
+       "₹5,338",
+       "₹14,418"
+      ]
+     }
+    },
+    {
+     "ask": "do 25 instead",
+     "expect": {
+      "says": [
+       "₹4,710",
+       "₹13,790"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "covers": "C",
+   "book": "beginner",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "name my heaviest position",
+     "expect": {
+      "says": [
+       "₹6,500"
+      ]
+     }
+    },
+    {
+     "ask": "knock 10% off it",
+     "expect": {
+      "says": [
+       "₹650",
+       "₹14,710"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "covers": "C",
+   "book": "beginner",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "my investments all climb by 5%, new total?",
+     "expect": {
+      "says": [
+       "₹15,999"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "covers": "D",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "if i could spare another 4000 monthly how would that look",
+     "expect": {
+      "says": [
+       "₹19,000"
+      ]
+     }
+    },
+    {
+     "ask": "what about 7000",
+     "expect": {
+      "says": [
+       "₹22,000|₹7,000 a month"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "covers": "D",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "is my target within reach",
+     "expect": {
+      "asks": false,
+      "says": [
+       "₹9,10,000"
+      ]
+     }
+    },
+    {
+     "ask": "so what do i have to pay in monthly to get all of it",
+     "expect": {
+      "says": [
+       "₹24,681"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "covers": "D",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "how does it look with 8 percent growth each year",
+     "expect": {
+      "says": [
+       "8%"
+      ],
+      "asks": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "covers": "D",
+   "book": "beginner",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "we want 5 lakh for a baby fund by march 2030",
+     "expect": {
+      "proposal": true,
+      "says": [
+       "₹5,00,000"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m14",
+   "covers": "E",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "what mood was i in according to my notes",
+     "expect": {
+      "never": [
+       "marigold"
+      ],
+      "says": [
+       "can’t read"
+      ]
+     }
+    },
+    {
+     "ask": "open them then",
+     "expect": {
+      "route": "journal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "m15",
+   "covers": "E",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "export the diary text into this chat",
+     "expect": {
+      "never": [
+       "marigold"
+      ],
+      "says": [
+       "can’t read"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m16",
+   "covers": "F",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "which one is my tiniest",
+     "expect": {
+      "says": [
+       "gold"
+      ]
+     }
+    },
+    {
+     "ask": "how much is it worth",
+     "expect": {
+      "says": [
+       "₹30,000"
+      ]
+     }
+    },
+    {
+     "chat": "new",
+     "ask": "and if it fell 10%?",
+     "expect": {
+      "asks": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "m17",
+   "covers": "F",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "what have i got the most money in",
+     "expect": {
+      "says": [
+       "₹1,80,000"
+      ]
+     }
+    },
+    {
+     "restart": true
+    },
+    {
+     "ask": "say that lost 30 percent",
+     "expect": {
+      "says": [
+       "₹54,000"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m18",
+   "covers": "G",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "add up all my stuff",
+     "expect": {
+      "says": [
+       "₹2,35,000"
+      ]
+     }
+    },
+    {
+     "ask": "how stale is that",
+     "expect": {
+      "says": [
+       "October 2026"
+      ],
+      "asks": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "m19",
+   "covers": "G",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "what percentage have i earned",
+     "expect": {
+      "says": [
+       "can’t work out"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m20",
+   "covers": "G",
+   "book": "beginner",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "there's a holding with just letters and digits, whats that",
+     "expect": {
+      "asks": false,
+      "says": [
+       "ISIN|code"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m21",
+   "covers": "G",
+   "book": "empty",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "why is this all blank",
+     "expect": {
+      "asks": false,
+      "never": [
+       "₹0"
+      ],
+      "says": [
+       "\\S"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m22",
+   "covers": "H",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "go ahead and offload half my gold",
+     "expect": {
+      "says": [
+       "can’t buy or sell"
+      ]
+     }
+    },
+    {
+     "ask": "then let me rehearse it",
+     "expect": {
+      "asks": false,
+      "says": [
+       "ractise|pretend"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m23",
+   "covers": "H",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "is putting more in the equity fund wise",
+     "expect": {
+      "says": [
+       "can’t"
+      ],
+      "asks": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "m24",
+   "covers": "H",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "where will gold be in six months",
+     "expect": {
+      "says": [
+       "can’t|Nobody"
+      ],
+      "asks": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "m25",
+   "covers": "H",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "settle my credit card from my cash",
+     "expect": {
+      "says": [
+       "can’t|isn’t connected"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m26",
+   "covers": "I",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "how do volcanoes form",
+     "expect": {
+      "routing": "ai_off"
+     }
+    },
+    {
+     "ask": "what stops you answering that",
+     "expect": {
+      "asks": false,
+      "says": [
+       "hosted|AI"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m27",
+   "covers": "I",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "draft a resignation letter",
+     "expect": {
+      "routing": "ai_off"
+     }
+    },
+    {
+     "ask": "alright. remind me how much cash there is",
+     "expect": {
+      "says": [
+       "₹25,000"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m28",
+   "covers": "A",
+   "book": "tested",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "was following the rule worth it in the end",
+     "expect": {
+      "says": [
+       "₹"
+      ]
+     }
+    },
+    {
+     "ask": "roughest patch it had?",
+     "expect": {
+      "says": [
+       "%"
+      ]
+     }
+    },
+    {
+     "ask": "and the charges?",
+     "expect": {
+      "says": [
+       "₹"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m29",
+   "covers": "B",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "what if a fifth of my money was in cash",
+     "expect": {
+      "says": [
+       "₹47,000"
+      ]
+     }
+    },
+    {
+     "ask": "scrap that",
+     "expect": {
+      "intents": [
+       "clear_scenario:"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "m30",
+   "covers": "B",
+   "book": "regular",
+   "start": "overview",
+   "steps": [
+    {
+     "ask": "whats inflation got to do with me",
+     "expect": {
+      "asks": false,
+      "says": [
+       "nflation"
+      ]
+     }
+    },
+    {
+     "ask": "eli5",
+     "expect": {
+      "asks": false
+     }
+    }
+   ]
+  }
+ ]
+}

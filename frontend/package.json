@@ -1,0 +1,35 @@
+{
+  "name": "kosh-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "lint": "eslint .",
+    "format": "prettier --check src product-tests *.json *.ts index.html",
+    "test:product": "playwright test"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "lucide-react": "0.468.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "vite": "7.3.8",
+    "typescript": "5.9.3",
+    "@vitejs/plugin-react": "5.2.0",
+    "@playwright/test": "1.64.1",
+    "@axe-core/playwright": "4.11.1",
+    "eslint": "9.35.0",
+    "typescript-eslint": "8.76.0",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "eslint-plugin-react-refresh": "0.4.24",
+    "prettier": "3.6.2",
+    "@types/node": "22.15.30",
+    "openapi-typescript": "7.13.0"
+  }
+}

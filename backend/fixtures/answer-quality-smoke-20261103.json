@@ -1,0 +1,227 @@
+[
+  {
+    "id": "portfolio",
+    "arm": "A",
+    "validated": true,
+    "semantic_review": "pending",
+    "verification_ms": 836.7445360054262,
+    "native_ms": 26995.926832001715,
+    "validation_ms": 3.1875540007604286,
+    "wall_ms": 28040.962163002405,
+    "response": {
+      "model": "qwen3:0.6b-kosh4",
+      "created_at": "2026-11-03T03:52:37.399831337Z",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 26779544561,
+      "load_duration": 6319014129,
+      "prompt_eval_count": 2222,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 18350949000,
+      "eval_count": 47,
+      "eval_duration": 2099399000,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"blocks\": [\n    {\n      \"category\": \"unknown\",\n      \"text\": \"These sources show only what was recorded. Complete account returns, live news and broker connectivity are unavailable.\"\n    }\n  ]\n}"
+      },
+      "thinking_present": false
+    }
+  },
+  {
+    "id": "portfolio",
+    "arm": "B",
+    "validated": false,
+    "semantic_review": "pending",
+    "verification_ms": 633.4135020006215,
+    "native_ms": 7211.5148849989055,
+    "error": {
+      "type": "DomainError",
+      "message": "Model numerical prose must use validated reference tokens."
+    },
+    "validation_ms": 1.9664030041894875,
+    "wall_ms": 7940.365807997296,
+    "response": {
+      "model": "qwen3:0.6b-kosh4",
+      "created_at": "2026-11-03T03:52:45.449326098Z",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 7056453413,
+      "load_duration": 1975193,
+      "prompt_eval_count": 559,
+      "prompt_eval_cached_count": 5,
+      "prompt_eval_duration": 3561227000,
+      "eval_count": 129,
+      "eval_duration": 3331995000,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"explanation\": \"The observed portfolio includes 235,000 INR in cash, with a total of 250,000 INR in known cash. The portfolio consists of a sample broad equity fund with 180,000 INR and a sample gold fund with 30,000 INR, as observed on 2026-10-27. The portfolio's scope is 235,000 INR, and the values are provided as last-known units.\",\n  \"quotes\": [\n   \t]\n}"
+      },
+      "thinking_present": false
+    }
+  },
+  {
+    "id": "holding",
+    "arm": "B",
+    "validated": false,
+    "semantic_review": "pending",
+    "verification_ms": 549.6140309987823,
+    "native_ms": 3955.347506001999,
+    "error": {
+      "type": "DomainError",
+      "message": "Model numerical prose must use validated reference tokens."
+    },
+    "validation_ms": 0.9265039989259094,
+    "wall_ms": 4583.793486999639,
+    "response": {
+      "model": "qwen3:0.6b-kosh4",
+      "created_at": "2026-11-03T03:52:50.02811649Z",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 3773940238,
+      "load_duration": 1004972,
+      "prompt_eval_count": 345,
+      "prompt_eval_cached_count": 127,
+      "prompt_eval_duration": 1310792000,
+      "eval_count": 105,
+      "eval_duration": 2412981000,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"explanation\": \"The selected holding dominates because it is a broad equity fund with a current value of 180,000 INR, which indicates its current market value. The fund is observed on 2026-10-27 and has no current holding refresh, suggesting it is not updated in real-time. The reason for its dominance is based on its observed value and the fact that it is a broad equity fund.\",\n  \"quotes\": [\n   \t]\n}"
+      },
+      "thinking_present": false
+    }
+  },
+  {
+    "id": "holding",
+    "arm": "A",
+    "validated": true,
+    "semantic_review": "pending",
+    "verification_ms": 851.2533219982288,
+    "native_ms": 15737.871787001495,
+    "validation_ms": 0.9787520029931329,
+    "wall_ms": 16670.622823003214,
+    "response": {
+      "model": "qwen3:0.6b-kosh4",
+      "created_at": "2026-11-03T03:53:06.767862787Z",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 15602157525,
+      "load_duration": 3320588,
+      "prompt_eval_count": 1747,
+      "prompt_eval_cached_count": 5,
+      "prompt_eval_duration": 13722537000,
+      "eval_count": 47,
+      "eval_duration": 1840303000,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"blocks\": [\n    {\n      \"category\": \"unknown\",\n      \"text\": \"These sources show only what was recorded. Complete account returns, live news and broker connectivity are unavailable.\"\n    }\n  ]\n}"
+      },
+      "thinking_present": false
+    }
+  },
+  {
+    "id": "follow-up",
+    "arm": "A",
+    "validated": true,
+    "semantic_review": "pending",
+    "verification_ms": 529.1948199956096,
+    "native_ms": 18081.352730005165,
+    "validation_ms": 1.1480089960969053,
+    "wall_ms": 18717.50635599892,
+    "response": {
+      "model": "qwen3:0.6b-kosh4",
+      "created_at": "2026-11-03T03:53:25.47356697Z",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 17912010333,
+      "load_duration": 3733055,
+      "prompt_eval_count": 2021,
+      "prompt_eval_cached_count": 131,
+      "prompt_eval_duration": 15747999000,
+      "eval_count": 47,
+      "eval_duration": 2029394000,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"blocks\": [\n    {\n      \"category\": \"unknown\",\n      \"text\": \"These sources show only what was recorded. Complete account returns, live news and broker connectivity are unavailable.\"\n    }\n  ]\n}"
+      },
+      "thinking_present": false
+    }
+  },
+  {
+    "id": "follow-up",
+    "arm": "B",
+    "validated": false,
+    "semantic_review": "pending",
+    "verification_ms": 1259.420392998436,
+    "native_ms": 13384.65600899508,
+    "error": {
+      "type": "DomainError",
+      "message": "Model numerical prose must use validated reference tokens."
+    },
+    "validation_ms": 2.2899379982845858,
+    "wall_ms": 14718.381246006174,
+    "response": {
+      "model": "qwen3:0.6b-kosh4",
+      "created_at": "2026-11-03T03:53:40.281053529Z",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 13274034031,
+      "load_duration": 1996905,
+      "prompt_eval_count": 795,
+      "prompt_eval_cached_count": 127,
+      "prompt_eval_duration": 4386833000,
+      "eval_count": 256,
+      "eval_duration": 8731217000,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"explanation\": \"The question relates to how regular investing contributes to achieving a financial goal. The selected holding, which is a sample broad equity fund, has a value of INR 180,000.00 as of 2026-10-27, and the goal is to reach INR 1,605,000.00 by 2034-10-27. The SIP (systematic investment plan) assumption indicates that regular contributions determine the amount added before the deadline, not just the holding itself. This shows that regular investing plays a key role in achieving the goal through systematic planning.\",\n  \"quotes\": [\n    {\n      \"passage_id\": \"fba42b2e18fd73bd0bbba3da1748b4d7:p1\",\n      \"text\": \"An SIP, or systematic investment plan, is an arrangement to invest a chosen amount regularly. A provider-reported SIP schedule is different from transfers that merely look regular. For a goal, the contribution assumption determines how much new money is added before its deadline; holdings alone do not show what you can afford.\"\n    }\n  ]\n}"
+      },
+      "thinking_present": false
+    }
+  },
+  {
+    "id": "goal",
+    "arm": "B",
+    "validated": false,
+    "semantic_review": "pending",
+    "verification_ms": 1025.407155000721,
+    "native_ms": 16052.307694000774,
+    "error": {
+      "type": "DomainError",
+      "message": "Model numerical prose must use validated reference tokens."
+    },
+    "validation_ms": 1.9764149983529933,
+    "wall_ms": 17191.018232995702,
+    "response": {
+      "model": "qwen3:0.6b-kosh4",
+      "created_at": "2026-11-03T03:53:57.405260585Z",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 15866317495,
+      "load_duration": 1181219,
+      "prompt_eval_count": 842,
+      "prompt_eval_cached_count": 132,
+      "prompt_eval_duration": 4862262000,
+      "eval_count": 316,
+      "eval_duration": 10927714000,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"explanation\": \"The question asks how much remains before the fixed goal date. The data shows that the goal has an assigned starting value of INR 180,000 and a value at the deadline of INR 1,605,000. The gap at the deadline is INR 895,000. These values are hypothetical and not actual financial facts. The explanation is based on the provided data and does not include any sources or calculations.\",\n  \"quotes\": [\n    {\n      \"passage_id\": \"fba42b2e18fd73bd0bbba3da1748b4d7:p1\",\n      \"text\": \"An SIP, or systematic investment plan, is an arrangement to invest a chosen amount regularly. A provider-reported SIP schedule is different from transfers that merely look regular. For a goal, the contribution assumption determines how much new money is added before its deadline; holdings alone do not show what you can afford.\"\n    },\n    {\n      \"passage_id\": \"2ced25858558bb14f30036b3bf18e03a:p1\",\n      \"text\": \"Returns are not guaranteed because future prices, distributions, costs and market conditions are uncertain. A fixed-return scenario is an entered assumption, not a prediction or a calibrated probability. A backtest describes a rule on its recorded dataset and cannot establish future profitability.\"\n    }\n  ]\n}"
+      },
+      "thinking_present": false
+    }
+  },
+  {
+    "id": "goal",
+    "arm": "A",
+    "validated": false,
+    "semantic_review": "pending",
+    "verification_ms": 1021.5288300023531,
+    "error": {
+      "type": "ReadTimeout",
+      "message": ""
+    },
+    "wall_ms": 31088.83887099364,
+    "response": {}
+  }
+]

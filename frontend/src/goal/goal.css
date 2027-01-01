@@ -1,0 +1,95 @@
+.goal-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 28px 36px;
+  align-items: start;
+}
+.goal-waiting {
+  display: grid;
+  place-content: center;
+  min-height: 200px;
+  padding: 24px;
+  border: 1.5px dashed var(--line-2);
+  border-radius: var(--r-m);
+  text-align: center;
+}
+.goal-result .hero {
+  font-size: 36px;
+}
+.counted {
+  display: grid;
+  gap: 8px;
+}
+.counted > legend {
+  margin-bottom: 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.counted li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 52px;
+  padding: 6px 0;
+}
+.counted label {
+  display: flex;
+  flex: 1 1 170px;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+  min-height: 40px;
+  cursor: pointer;
+}
+.counted label:has(:disabled) {
+  cursor: not-allowed;
+}
+.counted .key {
+  margin: 0;
+}
+.counted-part {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.counted-part input:not([type="checkbox"]) {
+  width: 104px;
+  min-height: 38px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.wrong {
+  color: var(--neg);
+}
+/* In a dialog the buttons stay in reach while the form scrolls behind them. */
+dialog .goal-result > form {
+  display: contents;
+}
+dialog .goal-result .problem {
+  scroll-margin-bottom: 84px;
+}
+dialog .goal-result .actions {
+  position: sticky;
+  bottom: -24px;
+  z-index: 1;
+  margin: 0;
+  padding: 14px 0 20px;
+  border-top: 1px solid var(--line);
+  background: var(--s1);
+}
+@media (max-width: 860px) {
+  .goal-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .goal-waiting {
+    min-height: 0;
+    padding: 14px 16px;
+  }
+}
+@media (max-width: 640px) {
+  dialog .goal-result .actions {
+    bottom: -18px;
+  }
+}

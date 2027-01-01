@@ -1,0 +1,2 @@
+version,original_id,account_id,effective_at,kind,instrument,quantity,amount,fee,currency,basis,price
+kosh-observation-v1,edge-holding,account-1,2026-10-28,holding,ISIN:INE002A01018,10,,,INR,,

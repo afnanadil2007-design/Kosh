@@ -1,0 +1,219 @@
+.journal-page {
+  display: grid;
+  gap: 16px;
+}
+.journal {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(250px, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+/* What is open stays in view while older entries are scrolled past. */
+.journal-pane {
+  position: sticky;
+  top: calc(var(--bar) + 16px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.to-entries {
+  display: none;
+  justify-self: start;
+}
+.new-entry {
+  justify-self: start;
+}
+.journal[data-writing="true"] .new-entry {
+  display: none;
+}
+/* Writing ----------------------------------------------------------------- */
+.writing {
+  overflow: hidden;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-m);
+  background: var(--s2);
+  transition: border-color var(--fast);
+}
+.writing:focus-within {
+  border-color: var(--accent);
+}
+.writing > input,
+.writing > textarea {
+  display: block;
+  padding-inline: 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.writing > :focus-visible {
+  outline: 0;
+}
+.writing > input {
+  padding-top: 14px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.writing > textarea {
+  min-height: 200px;
+  padding-bottom: 16px;
+  line-height: 1.65;
+  field-sizing: content;
+}
+.entry-form legend {
+  margin-bottom: 8px;
+}
+.kept {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+.entry-foot > p {
+  margin-left: auto;
+}
+/* Reading ----------------------------------------------------------------- */
+.reading header {
+  display: grid;
+  gap: 4px;
+}
+.reading h2 {
+  overflow-wrap: anywhere;
+}
+.entry-text {
+  max-width: 68ch;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+}
+.reading cite {
+  color: var(--ink-3);
+  font-size: 13px;
+  font-style: normal;
+}
+/* Past entries ------------------------------------------------------------ */
+/* Its hidden heading has to scroll with the page, not with the window. */
+.journal-past {
+  position: relative;
+}
+.entries-list {
+  display: grid;
+  gap: 14px;
+  justify-items: stretch;
+}
+.filters > .stack-s {
+  margin-top: 10px;
+}
+.found {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+.timeline {
+  display: grid;
+  gap: 2px;
+  list-style: none;
+}
+.timeline h3 {
+  margin: 12px 0 4px;
+  color: var(--ink-3);
+  font-size: 13px;
+  font-weight: 600;
+}
+.timeline li:first-child h3 {
+  margin-top: 0;
+}
+.entry-row {
+  display: grid;
+  gap: 2px;
+  width: calc(100% + 24px);
+  margin-inline: -12px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: var(--r-m);
+  background: none;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--fast);
+}
+.entry-row:hover {
+  background: var(--s2);
+}
+.entry-row[aria-current="true"] {
+  background: var(--plan-soft);
+  box-shadow: inset 2px 0 var(--plan);
+}
+.entry-row > * {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.entry-row > strong,
+.entry-row > small {
+  white-space: nowrap;
+}
+.entry-row > strong {
+  font-size: 14px;
+}
+.entry-row > span {
+  display: -webkit-box;
+  color: var(--ink-2);
+  font-size: 14px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.goal-row {
+  display: flex;
+  gap: 8px;
+  padding: 8px 0;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.goal-row svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--accent-ink);
+}
+/* With less room, the list and what is open take turns. */
+@container page (max-width: 720px) {
+  .journal {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .journal-pane {
+    position: static;
+  }
+  .journal[data-open="false"] > .journal-pane,
+  .journal[data-open="true"] > .journal-past,
+  .journal-page:has([data-open="true"]) > .muted {
+    display: none;
+  }
+  .to-entries,
+  .journal[data-writing="true"] .new-entry {
+    display: inline-flex;
+  }
+  .new-entry {
+    justify-self: stretch;
+  }
+  /* With nothing to list yet, the page opens on the form itself. */
+  .journal[data-empty="true"] > .journal-pane,
+  .journal[data-empty="true"] > .journal-past {
+    display: grid;
+  }
+  .journal[data-empty="true"] :is(.new-entry, .to-entries) {
+    display: none;
+  }
+  .openings > :nth-child(3) {
+    display: none;
+  }
+  .entry-foot > p {
+    width: 100%;
+    margin-left: 0;
+  }
+}

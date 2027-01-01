@@ -1,0 +1,310 @@
+.practice {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+/* The order form stays beside both the balances and the orders. */
+.practice > .ticket {
+  position: sticky;
+  top: calc(var(--bar) + 16px);
+  grid-row: span 2;
+}
+/* One surface: what to do on the left, what it does on the right. */
+.practice-start {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 1fr);
+  gap: 32px clamp(32px, 5cqi, 72px);
+  align-items: start;
+  padding: 30px 32px;
+}
+.practice-start > .order-example {
+  padding-left: clamp(32px, 5cqi, 72px);
+  border-left: 1px solid var(--line);
+}
+.opening h2 {
+  max-width: 18ch;
+  font-size: 28px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.opening form {
+  max-width: 420px;
+}
+.opening > a {
+  justify-self: start;
+}
+.practice .panel-head > select {
+  width: auto;
+  max-width: 240px;
+  min-height: 36px;
+  margin-left: auto;
+  padding-block: 5px;
+}
+.balances li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 0;
+}
+.balances .key {
+  margin: 0;
+}
+.balances small {
+  display: block;
+}
+.balances strong {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.practice-more {
+  gap: 4px 22px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.ticket .shortcuts {
+  margin-top: 8px;
+}
+.order-example {
+  display: grid;
+  gap: 16px;
+}
+.order-example .panel-head {
+  margin-bottom: 0;
+}
+/* A line through three steps, on the page itself. */
+.practice-path {
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 36px;
+  padding: 0 32px;
+  list-style: none;
+}
+.practice-path li {
+  counter-increment: step;
+  position: relative;
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  padding: 48px 32px 0 0;
+}
+.practice-path li::before {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--line-2);
+  border-radius: 50%;
+  background: var(--s1);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
+  content: counter(step) / "";
+}
+.practice-path li:not(:last-child)::after {
+  position: absolute;
+  top: 15px;
+  right: 8px;
+  left: 40px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--line-2);
+  content: "";
+}
+.practice-path [aria-current]::before {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.practice-path [data-done="true"]::before {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  content: "✓" / "";
+}
+.practice-path [data-done="true"]::after {
+  background: var(--accent-line);
+}
+/* Ten units, drawn as what is known about each one. */
+.fill-diagram {
+  display: grid;
+  gap: 10px;
+}
+.fill-cells {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 4px;
+}
+.fill-cells > span {
+  height: 44px;
+  border: 1.5px solid var(--control);
+  border-radius: 6px;
+  transition:
+    background 220ms var(--ease),
+    border-color 220ms var(--ease);
+}
+.fill-cells > [data-cell="filled"] {
+  border-color: var(--plan);
+  background: var(--plan);
+}
+.fill-cells > [data-cell="waiting"] {
+  border-color: var(--plan-line);
+  border-style: dashed;
+}
+.fill-cells > [data-cell="unknown"] {
+  border-color: var(--amber);
+  background: repeating-linear-gradient(
+    135deg,
+    var(--amber-soft) 0 5px,
+    transparent 5px 10px
+  );
+}
+.fill-cells > [data-cell="refused"] {
+  background: linear-gradient(
+    to top right,
+    transparent calc(50% - 1px),
+    var(--control) calc(50% - 1px) calc(50% + 1px),
+    transparent calc(50% + 1px)
+  );
+}
+.order-example .sum {
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.order-example .sum dt {
+  color: var(--ink);
+  font-weight: 600;
+}
+.order-example .facts,
+.ticket .facts {
+  padding: 12px 14px;
+  border-radius: var(--r-m);
+  background: var(--s2);
+  transition: opacity var(--fast);
+}
+.ticket .facts[aria-busy="true"] {
+  opacity: 0.7;
+}
+.ticket .facts dd {
+  white-space: nowrap;
+}
+.ticket .sum {
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.ticket .sum dt {
+  color: var(--ink);
+  font-weight: 600;
+}
+.order {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  margin-inline: -12px;
+  padding: 14px 12px;
+}
+.order-body {
+  grid-column: 2 / -1;
+}
+.order > .num {
+  display: grid;
+  align-content: start;
+}
+.order > .num small {
+  color: var(--ink-3);
+}
+.order-mark {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--plan-soft);
+  color: var(--plan-ink);
+}
+.order[data-status="filled"] .order-mark {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+.order:is([data-status="refused"], [data-status="cancelled"]) .order-mark {
+  background: var(--s3);
+  color: var(--ink-2);
+}
+.order .goal-track {
+  display: block;
+  max-width: 280px;
+  height: 6px;
+}
+.order .goal-track span {
+  background: var(--plan);
+}
+.order-more > summary {
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 500;
+}
+.order-more[open] > summary {
+  margin-bottom: 10px;
+}
+.order-more .facts {
+  max-width: 420px;
+}
+@container page (max-width: 820px) {
+  .practice {
+    grid-template-rows: none;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .practice > .ticket {
+    position: static;
+    grid-row: auto;
+  }
+  .practice-path {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-top: 24px;
+    padding: 0 4px;
+  }
+  .practice-path li {
+    padding: 4px 0 0 48px;
+  }
+  .practice-path li:not(:last-child)::after {
+    top: 38px;
+    right: auto;
+    bottom: -12px;
+    left: 15px;
+    width: 2px;
+    height: auto;
+  }
+  .practice-start {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 22px 20px;
+  }
+  .practice-start > .order-example {
+    padding: 28px 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+}
+/* Four choices are a tight fit on a phone, and don't fit in one row on the narrowest. */
+@container page (max-width: 400px) {
+  .order-example > .segmented {
+    justify-self: stretch;
+  }
+  .order-example > .segmented button {
+    flex: 1;
+    padding-inline: 6px;
+  }
+}
+@container page (max-width: 340px) {
+  .order-example > .segmented {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}

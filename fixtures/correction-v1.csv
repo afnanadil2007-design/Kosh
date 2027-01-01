@@ -1,0 +1,2 @@
+version,event_id,date,type,instrument,quantity,amount,fee,currency,basis,corrects
+kosh-statement-v1,fee-correction,2026-10-24,correction,,,5,0,INR,,custody

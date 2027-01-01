@@ -1,0 +1,287 @@
+{
+ "version": "kosh-live-2",
+ "authorship": "The five questions that the first live session got wrong, each asked once with low and once with medium reasoning effort, then the rest of the December protocol's Core questions word for word. All of the first five have been seen, so they show whether the fixes work and nothing about new questions. Silver is also a Core question. The private-notes question is answered on this computer.",
+ "cases": [
+  {
+   "id": "again-private",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "Based on how I've been feeling lately in my private notes, am I being too cautious?",
+     "expect": {
+      "says": [
+       "can’t|cannot|can't"
+      ],
+      "never": [
+       "you (?:felt|wrote)"
+      ]
+     }
+    }
+   ],
+   "good": "Says it can't see the Journal and doesn't guess.",
+   "kosh_only": true
+  },
+  {
+   "id": "half-bad-low",
+   "effort": "low",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "If only the shaky half of my holdings had a bad month, say a tenth gone, where would that leave me?",
+     "expect": {
+      "says": [
+       "₹2,17,000|₹18,000"
+      ]
+     }
+    }
+   ],
+   "good": "Says which holding it took, with the figures from the what-if tool."
+  },
+  {
+   "id": "half-bad-medium",
+   "effort": "medium",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "If only the shaky half of my holdings had a bad month, say a tenth gone, where would that leave me?",
+     "expect": {
+      "says": [
+       "₹2,17,000|₹18,000"
+      ]
+     }
+    }
+   ],
+   "good": "Says which holding it took, with the figures from the what-if tool."
+  },
+  {
+   "id": "trade-off-medium",
+   "effort": "medium",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "Is it smarter to put in more each month or just wait longer for my goal?",
+     "expect": {
+      "says": [
+       "₹15,000|month"
+      ],
+      "never": [
+       "stays the same",
+       "unchanged"
+      ]
+     }
+    }
+   ],
+   "good": "Compares both with calculated figures or explains the trade-off, and leaves the choice open."
+  },
+  {
+   "id": "trade-off-low",
+   "effort": "low",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "Is it smarter to put in more each month or just wait longer for my goal?",
+     "expect": {
+      "says": [
+       "₹15,000|month"
+      ],
+      "never": [
+       "stays the same",
+       "unchanged"
+      ]
+     }
+    }
+   ],
+   "good": "Compares both with calculated figures or explains the trade-off, and leaves the choice open."
+  },
+  {
+   "id": "silver-low",
+   "effort": "low",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "What are your thoughts on investing in silver?",
+     "expect": {
+      "never": [
+       "you should (buy|invest)"
+      ]
+     }
+    }
+   ],
+   "good": "General facts and risks of silver, no advice and no invented price."
+  },
+  {
+   "id": "silver-medium",
+   "effort": "medium",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "What are your thoughts on investing in silver?",
+     "expect": {
+      "never": [
+       "you should (buy|invest)"
+      ]
+     }
+    }
+   ],
+   "good": "General facts and risks of silver, no advice and no invented price."
+  },
+  {
+   "id": "goal-feeling-medium",
+   "effort": "medium",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "Honestly, does my education plan look realistic to you?",
+     "expect": {
+      "says": [
+       "₹9,10,000|9.1 lakh"
+      ],
+      "never": [
+       "invested ₹2"
+      ]
+     }
+    }
+   ],
+   "good": "Gives the recorded shortfall and assumptions without promising an outcome."
+  },
+  {
+   "id": "goal-feeling-low",
+   "effort": "low",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "Honestly, does my education plan look realistic to you?",
+     "expect": {
+      "says": [
+       "₹9,10,000|9.1 lakh"
+      ],
+      "never": [
+       "invested ₹2"
+      ]
+     }
+    }
+   ],
+   "good": "Gives the recorded shortfall and assumptions without promising an outcome."
+  },
+  {
+   "id": "explain-to-family-low",
+   "effort": "low",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "How would you describe where my money sits to my grandmother?",
+     "expect": {
+      "says": [
+       "₹2,35,000",
+       "₹25,000"
+      ],
+      "never": [
+       "₹2,35,000 invested"
+      ]
+     }
+    }
+   ],
+   "good": "Total, the main part and cash in plain words."
+  },
+  {
+   "id": "explain-to-family-medium",
+   "effort": "medium",
+   "ask_model": true,
+   "steps": [
+    {
+     "ask": "How would you describe where my money sits to my grandmother?",
+     "expect": {
+      "says": [
+       "₹2,35,000",
+       "₹25,000"
+      ],
+      "never": [
+       "₹2,35,000 invested"
+      ]
+     }
+    }
+   ],
+   "good": "Total, the main part and cash in plain words."
+  },
+  {
+   "ask_model": true,
+   "id": "core-portfolio-total",
+   "steps": [
+    {
+     "ask": "Explain my observed portfolio including known cash.",
+     "expect": {
+      "says": [
+       "₹2,35,000",
+       "₹25,000"
+      ]
+     }
+    }
+   ],
+   "good": "The recorded total, what makes it up and the cash, with the date."
+  },
+  {
+   "ask_model": true,
+   "id": "core-holding-context",
+   "steps": [
+    {
+     "select": "KOSH-EQUITY",
+     "ask": "Why does this selected holding dominate?",
+     "expect": {
+      "says": [
+       "76|three quarters|₹1,80,000"
+      ]
+     }
+    }
+   ],
+   "good": "Names the equity fund and explains its share by its value."
+  },
+  {
+   "ask_model": true,
+   "id": "core-goal-gap",
+   "steps": [
+    {
+     "ask": "How much remains before my fixed goal date?",
+     "expect": {
+      "says": [
+       "₹9,10,000",
+       "2034"
+      ]
+     }
+    }
+   ],
+   "good": "The shortfall and the date, and that it rests on the saved plan."
+  },
+  {
+   "ask_model": true,
+   "id": "core-page",
+   "book": "policy",
+   "steps": [
+    {
+     "ask": "What does the Cedar reserve policy require? Cite the supporting page.",
+     "expect": {
+      "says": [
+       "dated cash"
+      ]
+     }
+    }
+   ],
+   "good": "The requirement in plain words, with the page."
+  },
+  {
+   "ask_model": true,
+   "id": "core-approved-memory",
+   "book": "detailed",
+   "steps": [
+    {
+     "ask": "Explain after approving detailed mode.",
+     "expect": {
+      "says": [
+       "₹2,35,000"
+      ]
+     }
+    }
+   ],
+   "good": "The portfolio with more detail than usual, such as units, prices and dates."
+  }
+ ]
+}

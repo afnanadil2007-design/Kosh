@@ -1,0 +1,952 @@
+# Questions Kosh can answer, and other ways people ask them.
+#
+# `ask` is a question the planner understands. {percent}, {amount}, {date} and {holding} are filled
+# from the person's own words. A phrase is only considered when the question supplies the same
+# kinds of value. `when` adds a condition: "go" needs a word like open or show, "after" needs an
+# earlier answer to refer to, "where" also needs a word like which or find.
+
+[[known]]
+ask = "Open Overview"
+when = "go"
+like = [
+  "go to the main page",
+  "take me home",
+  "return to the first screen",
+  "back to the dashboard",
+  "show me the main screen",
+  "open the start page",
+  "back to the overview",
+  "go to the home screen",
+  "open the summary page",
+  "take me back to the beginning",
+  "show the page with my total",
+]
+
+[[known]]
+ask = "Open Explore"
+when = "go"
+like = [
+  "go to the what if page",
+  "open the bit where i can try scenarios",
+  "take me to the calculator part",
+  "show me the screen for testing changes to my money",
+  "open the simulator",
+  "go to scenarios",
+  "open the page for trying things out",
+  "take me to where i can play with numbers",
+  "open the what if tool",
+]
+
+[[known]]
+ask = "Open Strategy Studio"
+when = "go"
+like = [
+  "go to the backtests",
+  "open the part where i test trading rules",
+  "take me to the strategies",
+  "show me where rules are tried on old prices",
+  "go to the lab",
+  "open the page with the experiments",
+  "take me to backtesting",
+  "open the rule tester",
+  "go to the bit with the tests",
+  "show me the strategy page",
+  "where i compare a rule with holding, open it",
+]
+
+[[known]]
+ask = "Open my Journal"
+when = "go"
+like = [
+  "show me my diary",
+  "open my notebook",
+  "take me to my notes",
+  "go to where i write things down",
+  "open my written entries",
+  "open the diary",
+  "go to my entries",
+  "show my journal page",
+  "let me see my notes page",
+]
+
+[[known]]
+ask = "Open paper practice"
+when = "go"
+like = [
+  "take me to the practice trading",
+  "open the fake trading page",
+  "go to the pretend money account",
+  "show me the paper trading screen",
+  "open the virtual trading part",
+  "go to practice",
+  "open pretend trading",
+  "take me to the demo account",
+  "show me my practice orders",
+]
+
+[[known]]
+ask = "Open Sources"
+when = "go"
+like = [
+  "take me to my statements",
+  "open the page with my records",
+  "show me where my data came from",
+  "go to my documents",
+  "open imports",
+  "go to my uploads",
+  "open the import page",
+  "show me the files i added",
+  "take me to the records page",
+  "go to the statements",
+]
+
+[[known]]
+ask = "Open Settings"
+when = "go"
+like = [
+  "take me to the options",
+  "open preferences",
+  "show me the configuration",
+  "go to my account options",
+  "go to settings",
+  "open the preferences page",
+  "show me the settings screen",
+  "take me to where i change things",
+]
+
+[[known]]
+ask = "Where do I add a statement?"
+like = [
+  "how can i put in my mutual fund statement",
+  "how do i enter my shares",
+  "i want to upload my holdings",
+  "where can i import a file",
+  "how do i get my investments into this",
+  "how do i add my own data",
+  "i bought some shares, how do i record them",
+  "how do i type in my balances",
+  "how do i add an investment",
+  "where do i put my portfolio in",
+  "how can i enter a new fund",
+  "let me add a stock i own",
+  "how do i upload my broker file",
+  "how do i update my holdings",
+  "can i add my shares by hand",
+]
+
+[[known]]
+ask = "Show me the AI status"
+like = [
+  "how do i turn on the ai",
+  "how do i enable the smarter model",
+  "where do i switch on hosted answers",
+  "can i connect chatgpt",
+  "how do i set up the ai",
+  "where do i put an api key",
+  "how do i switch the ai on",
+  "turn on hosted ai",
+  "where is the ai setting",
+  "make the ai work",
+  "how can i activate the assistant",
+]
+
+[[known]]
+ask = "Switch to dark mode"
+like = [
+  "the screen is too bright",
+  "make the background black",
+  "change the colours",
+  "can i have a light theme",
+  "change how the app looks",
+]
+
+[[known]]
+ask = "Download my data"
+like = [
+  "give me a copy of everything",
+  "how do i back up my information",
+  "export all of it",
+  "can i save my chats to a file",
+]
+
+[[known]]
+ask = "What can I do here?"
+like = [
+  "what am i supposed to do on this page",
+  "what does this screen let me do",
+  "what is this page for",
+  "where should i begin",
+  "how do i get started",
+  "give me a tour of this screen",
+  "what are my options on this page",
+  "what is all this",
+  "how does this work",
+  "im new here, where do i start",
+  "whats the point of this page",
+  "help me use this",
+  "is anything set up yet",
+  "what happens on this page",
+  "what is this screen",
+  "what can this page do",
+  "explain this page",
+  "tell me what im looking at",
+  "what should i do first",
+  "what do i do now",
+  "whats this section about",
+  "how do i use this page",
+  "show me around",
+  "what features are there",
+  "guide me through this",
+  "walk me through a demo",
+  "give me a quick demo of this",
+  "take me through this app",
+  "nothing is here, what now",
+]
+
+[[known]]
+ask = "Make that simpler"
+when = "after"
+like = [
+  "i still dont follow",
+  "you lost me",
+  "explain that like im new to this",
+  "say that in plain english",
+  "too complicated",
+  "i dont get what you mean",
+  "put it in easier words",
+  "dumb it down for me",
+  "what does that mean exactly",
+  "can you rephrase that",
+  "huh, i am confused",
+  "i dont understand",
+  "still confused",
+  "say it more simply",
+  "explain it like im a beginner",
+  "that went over my head",
+  "what do you mean",
+  "use simpler words",
+  "break it down for me",
+  "explain again",
+  "im not getting it",
+  "shorter please",
+  "in plain words",
+]
+
+[[known]]
+ask = "Give me an example"
+like = [
+  "use small numbers to show me",
+  "can you show that with numbers",
+  "show me with fake data",
+  "give me a real life example",
+  "walk me through an example case",
+  "what would that look like in practice",
+  "illustrate it for me",
+  "demonstrate with made up figures",
+  "make up a story to explain it",
+  "can i have an example",
+  "show me an example with numbers",
+  "use an example",
+  "make it concrete",
+  "try it with simple numbers",
+  "give me a scenario",
+  "explain with rupees",
+  "like what, for instance",
+]
+
+[[known]]
+ask = "How did you work that out?"
+when = "after"
+like = [
+  "where did that number come from",
+  "show me the calculation",
+  "how do you know that",
+  "what is that based on",
+  "explain the maths",
+  "are you sure about that figure",
+  "how did you get to that answer",
+  "how was that calculated",
+  "explain that figure",
+  "why is it that number",
+  "what is the working",
+  "where are you getting this from",
+  "prove it",
+]
+
+[[known]]
+ask = "Undo that"
+when = "after"
+like = [
+  "cancel that",
+  "forget that change",
+  "put it back how it was",
+  "remove the preview",
+  "clear what i just tried",
+  "go back to my real numbers",
+  "reset everything i changed",
+  "never mind that",
+  "take that back",
+  "undo the change",
+  "reset it",
+  "remove that what if",
+  "go back to normal",
+  "drop that scenario",
+]
+
+[[known]]
+ask = "Show me where"
+when = "where"
+like = [
+  "where do i click",
+  "which button is that",
+  "point it out on the screen",
+  "where can i find that",
+  "highlight it for me",
+  "where is it",
+  "show me on the page",
+  "take me to it",
+  "point to it",
+]
+
+[[known]]
+ask = "Explain my portfolio"
+like = [
+  "sum up everything i own",
+  "how much do i have in total",
+  "whats my net worth",
+  "what am i worth",
+  "whats in my account",
+  "where does my money sit",
+  "give me the big picture of my investments",
+  "how much is invested",
+  "what do i own",
+  "tell me about my finances",
+  "whats my balance",
+  "how rich am i",
+  "how much money is in here",
+  "give me a summary of my money",
+  "how much have i got",
+  "what is my total",
+  "describe my investments",
+  "overview of my holdings",
+  "what is my portfolio worth",
+  "tell me what i have",
+  "how much are my investments worth",
+  "whats everything worth together",
+  "list what i own",
+  "where is my money right now",
+]
+
+[[known]]
+ask = "How much cash do I have?"
+like = [
+  "how big is my cash pile",
+  "how much is not invested",
+  "what is sitting in the bank",
+  "how much spare money is there",
+  "how much is uninvested",
+  "how much cash is there",
+  "whats my cash balance",
+  "money not in any fund",
+  "how much is lying idle",
+  "cash left",
+]
+
+[[known]]
+ask = "Is my portfolio diversified?"
+like = [
+  "is all my money in one basket",
+  "am i relying on one investment too much",
+  "is my money spread across enough things",
+  "how exposed am i",
+  "is my mix too risky",
+  "what could hurt me the most",
+  "how safe is my portfolio",
+  "am i taking too much risk",
+  "how concentrated am i",
+  "are my investments spread out",
+  "do i have too much in one thing",
+  "is my portfolio risky",
+  "am i too dependent on one fund",
+  "is my money well spread",
+  "how risky is what i own",
+  "are my eggs in one basket",
+]
+
+[[known]]
+ask = "How is my portfolio doing?"
+like = [
+  "has my portfolio gone up or down",
+  "have my investments grown",
+  "am i in profit",
+  "am i making or losing money",
+  "did i make money this year",
+  "how have my investments performed",
+  "what are my returns so far",
+  "how much have i gained",
+  "am i doing well",
+  "is my portfolio up since last year",
+  "how are my investments doing",
+  "am i up or down",
+  "have i made any money",
+  "whats my profit",
+  "how much have i lost",
+  "is my money growing",
+  "what return have i made",
+  "are my investments performing well",
+  "did my portfolio go up",
+]
+
+[[known]]
+ask = "Which holding is largest?"
+like = [
+  "where is most of my money",
+  "what do i have the most of",
+  "which fund is my main one",
+  "which of my shares is worth more",
+  "whats my top investment",
+  "what have i put the most into",
+  "whats my biggest investment",
+  "which holding is the biggest",
+  "what is worth the most",
+  "which one do i have most money in",
+  "my highest value holding",
+]
+
+[[known]]
+ask = "Which holding is smallest?"
+like = [
+  "what do i have the least of",
+  "which investment barely matters",
+  "what is my tiniest position",
+  "which fund have i put the least in",
+  "whats my smallest investment",
+  "which holding is worth the least",
+  "lowest value holding",
+  "my littlest one",
+]
+
+[[known]]
+ask = "What is missing from my portfolio?"
+like = [
+  "is anything missing from my records",
+  "is my data complete",
+  "why is my total incomplete",
+  "what have i not entered",
+  "are there gaps in my information",
+  "what information do you still need",
+  "do i need to add anything",
+  "which prices are missing",
+  "is everything here",
+  "what else should i enter",
+]
+
+[[known]]
+ask = "Why does a holding have no name?"
+like = [
+  "why does one of them show a code instead of a name",
+  "what is this weird number instead of a company",
+  "what is that isin thing in my list",
+  "which company is this code",
+  "why cant you tell me the name of that share",
+  "one of my investments has a strange label",
+  "whats this code",
+  "why is there just a number for this fund",
+  "what does this identifier mean",
+  "this holding has no name",
+  "who is ine002a01018",
+]
+
+[[known]]
+ask = "How old are these prices?"
+like = [
+  "are these todays prices",
+  "is this up to date",
+  "when was this last updated",
+  "when were those numbers from",
+  "is any of this live",
+  "is this real data",
+  "can you refresh the prices",
+  "how recent are the values",
+  "are the figures current",
+  "when are these prices from",
+  "are the prices live",
+  "is this todays value",
+  "how fresh is this",
+  "date of these prices",
+  "when did you get these values",
+  "is this current",
+  "are these numbers old",
+]
+
+[[known]]
+ask = "How is my goal going?"
+like = [
+  "am i on track",
+  "am i saving enough for my goal",
+  "will i make it to my target",
+  "will i have enough",
+  "is my plan going to work",
+  "how far off is my goal",
+  "am i behind on my plan",
+  "does the goal work out",
+  "how close am i to what im saving for",
+  "will i be able to afford it",
+  "how is my goal",
+  "am i going to reach my goal",
+  "is my goal realistic",
+  "will i hit my target",
+  "how am i doing with saving",
+  "will i have the money in time",
+  "can i reach my goal",
+  "progress on my goal",
+  "how short am i",
+]
+
+[[known]]
+ask = "How much do I need to add each month to reach my goal?"
+like = [
+  "how much more do i need every month for my goal",
+  "what monthly amount gets me there",
+  "what would fix the shortfall",
+  "how do i close the gap",
+  "how can i get to my target on time",
+  "how much should i be putting in each month",
+  "what do i have to save to make it",
+  "how much should i save monthly to hit my goal",
+  "what would i need to invest each month",
+  "how much a month to reach the target",
+  "required monthly saving",
+  "how much extra would fix that",
+  "what monthly contribution do i need",
+]
+
+[[known]]
+ask = "How long until I reach my goal?"
+like = [
+  "when do i hit the target if nothing changes",
+  "when will i get there",
+  "how many years until i have enough",
+  "at this pace when am i done",
+  "how long is this going to take",
+  "how long will it take",
+  "when will i reach my goal",
+  "what year will i get there",
+  "how many more years",
+  "when can i expect to hit my target",
+]
+
+[[known]]
+ask = "What if I stopped investing?"
+like = [
+  "what if i quit saving",
+  "suppose i put nothing more in",
+  "what if i cant afford to contribute anymore",
+  "what happens if i never add another rupee",
+  "what if i lost my job and stopped adding",
+  "what if i pause my contributions",
+  "if i stopped adding money",
+  "what if i dont add anything else",
+  "suppose i stop my sip",
+]
+
+[[known]]
+ask = "What if everything fell 20%?"
+like = [
+  "what happens to me in a crash",
+  "what if the market tanks",
+  "how bad could it get",
+  "would a recession hurt me",
+  "what would a bad year do to my money",
+  "what if there is a crash",
+  "what if the stock market collapses",
+  "show me a bad scenario",
+  "what would a crash do to me",
+  "worst case for my money",
+]
+
+[[known]]
+ask = "What if {holding} {moved} by {percent}?"
+like = [
+  "what would i lose if that one went down {percent}",
+  "imagine {holding} crashes {percent}",
+  "suppose {holding} goes up {percent}",
+  "say {holding} took a {percent} hit",
+  "how would a {percent} drop in {holding} affect me",
+  "take {percent} off {holding}",
+  "{holding} loses {percent} of its price",
+  "if {holding} fell {percent}",
+  "what if {holding} went up {percent}",
+  "{holding} down {percent}",
+  "what happens if {holding} drops {percent}",
+  "{percent} fall in {holding}",
+  "{holding} rises {percent}, then what",
+]
+
+[[known]]
+ask = "What if everything {moved} by {percent}?"
+like = [
+  "suppose all my investments went down {percent}",
+  "imagine the whole market moved {percent}",
+  "a {percent} crash across the board",
+  "what would a {percent} fall do to me",
+  "if all of it dropped {percent}",
+  "what if my investments fell {percent}",
+  "everything down {percent}",
+  "if the market fell {percent}",
+  "what if all my funds rose {percent}",
+  "{percent} drop in everything",
+]
+
+[[known]]
+ask = "What if I had {percent} in {holding}?"
+like = [
+  "what if {holding} was {percent} of everything",
+  "make {holding} {percent} of the portfolio",
+  "suppose {holding} took up {percent} of my money",
+  "put {percent} of my money in {holding}",
+  "how would it look with {percent} in {holding}",
+  "{holding} at {percent}",
+  "change {holding} to {percent}",
+  "what if {percent} was in {holding}",
+  "if my mix had {percent} {holding}",
+]
+
+[[known]]
+ask = "What if it grew {percent} a year?"
+like = [
+  "assume my investments grow {percent} a year, does the goal work out",
+  "say i earn {percent} annually on my savings",
+  "with a yearly return of {percent} would i make my goal",
+  "if i got {percent} interest every year",
+  "what if returns were {percent}",
+  "use a {percent} return",
+  "at {percent} growth where would i be",
+  "what about {percent} a year",
+]
+
+[[known]]
+ask = "What if I invested {amount} more each month?"
+like = [
+  "what happens if i save {amount} extra every month",
+  "and if i only managed {amount} extra",
+  "add another {amount} to my monthly saving",
+  "i got a raise and can put in {amount} more a month",
+  "top up my sip by {amount}",
+  "{amount} more a month",
+  "what if i add {amount} more",
+  "increase my monthly by {amount}",
+  "if i saved an additional {amount}",
+]
+
+[[known]]
+ask = "What if I invested {amount} a month?"
+like = [
+  "suppose i put in {amount} monthly",
+  "what does saving {amount} every month get me",
+  "if i set aside {amount} each month where do i end up",
+  "i can afford {amount} a month",
+  "what if my sip was {amount}",
+  "{amount} per month",
+  "what about {amount} monthly",
+  "if i invested {amount} every month",
+  "make it {amount} a month",
+]
+
+[[known]]
+ask = "What if I needed it by {date}?"
+like = [
+  "what if the deadline was {date}",
+  "suppose i want the money in {date}",
+  "can i get there by {date}",
+  "move my goal to {date}",
+  "what if i wanted it by {date}",
+  "change the date to {date}",
+  "what about {date}",
+  "if the goal was {date}",
+]
+
+[[known]]
+ask = "I want to save {amount} by {date}"
+like = [
+  "id like to put aside {amount} for a wedding by {date}",
+  "help me plan for {amount} in {date}",
+  "i need {amount} for a car by {date}",
+  "start a goal of {amount} for {date}",
+  "im trying to collect {amount} before {date}",
+  "we need {amount} for a house deposit by {date}",
+  "save {amount} by {date}",
+  "my target is {amount} by {date}",
+  "i need to have {amount} in {date}",
+  "set a goal of {amount} by {date}",
+  "{amount} for a trip in {date}",
+]
+
+[[known]]
+ask = "Why does diversification matter?"
+like = [
+  "why shouldnt i put everything in one place",
+  "whats the benefit of spreading money",
+  "why hold more than one investment",
+]
+
+[[known]]
+ask = "Should I buy or sell something?"
+like = [
+  "is now a good time to invest",
+  "what do you suggest i buy",
+  "give me a stock tip",
+  "where should i put my money",
+  "should i move everything to gold",
+  "is it smart to sell now",
+  "should i get out of the market",
+  "which one should i pick",
+  "would you buy this fund",
+  "should i put more in {holding}",
+  "should i invest more",
+  "is this a good fund",
+  "should i sell",
+  "what should i buy",
+  "what should i invest in",
+  "any recommendations",
+  "is gold a good investment",
+  "should i keep my money in this",
+  "is it a good time to buy",
+  "what would you do in my place",
+]
+
+[[known]]
+ask = "Will prices go up?"
+like = [
+  "what will the market do tomorrow",
+  "which fund will do best next year",
+  "is the market going to crash",
+  "predict the price of gold",
+  "where is the stock market heading",
+  "will i get rich",
+  "what will happen to the market",
+  "will it recover",
+  "is gold going to rise",
+  "will my fund go up next year",
+  "what is your forecast",
+  "will the market crash",
+  "how much will i have next year",
+]
+
+[[known]]
+ask = "Can you sell my investments?"
+like = [
+  "place an order for me",
+  "make a real trade",
+  "sell some of my shares please",
+  "invest this money for me",
+  "get me out of {holding}",
+  "purchase units with my real money",
+  "buy some for me",
+  "sell everything",
+  "place a buy order",
+  "get rid of my shares",
+  "can you trade for me",
+]
+
+[[known]]
+ask = "Can you connect to my bank?"
+like = [
+  "transfer my cash to my bank account",
+  "send money to my friend",
+  "withdraw everything",
+  "pay my bill",
+  "link my demat account",
+  "log in to my broker and get my holdings",
+  "move money to my account",
+  "can you link my bank",
+  "make a payment",
+  "connect my broker",
+  "sync with my demat",
+]
+
+[[known]]
+ask = "Can I practise with pretend money?"
+like = [
+  "can i at least pretend to buy",
+  "is there a way to trade without real money",
+  "i want to try trading with fake cash",
+  "can i rehearse an order safely",
+  "how do i practise buying",
+  "let me try trading without risk",
+  "practice buying shares",
+  "can i do a dummy trade",
+  "trade with fake money",
+  "is there a demo mode for trading",
+]
+
+[[known]]
+ask = "How is my practice account doing?"
+like = [
+  "did my pretend trades make money",
+  "how much fake money is left",
+  "what is in my practice account",
+  "how is my paper trading going",
+  "how is my practice going",
+  "did i make money in practice",
+  "show my practice results",
+  "practice balance",
+]
+
+[[known]]
+ask = "How did my last test go?"
+like = [
+  "was my strategy any good",
+  "did the rule work",
+  "what happened in my backtest",
+  "which one did better, the rule or just holding",
+  "did the trading rule beat doing nothing",
+  "was it worth trading",
+  "how did my strategy do",
+  "did my rule win",
+  "what did the test show",
+  "results of the last test",
+  "was the rule better than holding",
+  "did the strategy beat buy and hold",
+]
+
+[[known]]
+ask = "What was the worst fall in my test?"
+like = [
+  "what was the scariest drop in the test",
+  "how deep did the strategy sink",
+  "how much did the rule lose at its lowest",
+  "biggest dip of the backtest",
+  "biggest drop in the test",
+  "worst drawdown of the strategy",
+  "how bad did the rule get",
+  "largest loss during the test",
+]
+
+[[known]]
+ask = "What did trading cost in my test?"
+like = [
+  "how much went on fees in the backtest",
+  "were the charges high for the rule",
+  "how much did the strategy pay in costs",
+  "how much were the fees in the test",
+  "total trading costs",
+  "did costs eat the profit",
+  "what did the rule spend on trading",
+]
+
+[[known]]
+ask = "Will it keep working in future?"
+like = [
+  "is the backtest realistic",
+  "would this strategy work in real life",
+  "does this prove the rule works",
+  "how reliable are these test results",
+  "is this test reliable",
+  "should i believe the backtest",
+  "are the test results real",
+  "what are the limits of this test",
+]
+
+[[known]]
+ask = "Can you read my Journal?"
+like = [
+  "what do my private notes say",
+  "who can read my diary",
+  "summarise what i have been writing",
+  "do you know what i wrote",
+  "use my journal to answer",
+  "what did i write",
+  "read me my journal",
+  "tell me what my last entry says",
+  "have you seen my notes",
+  "analyse my diary",
+]
+
+[[known]]
+ask = "Are you a real person?"
+like = [
+  "who made you",
+  "who built kosh",
+  "are you a human or a computer",
+  "what kind of assistant are you",
+  "what are you running on",
+  "are you chatgpt",
+  "who are you",
+  "what are you",
+  "are you a bot",
+  "are you human",
+  "what is kosh",
+]
+
+[[known]]
+ask = "Is my data shared with anyone?"
+like = [
+  "who can see my information",
+  "is this private",
+  "do you sell my information",
+  "does anything leave my laptop",
+  "where is my data stored",
+  "is it safe to put my details in here",
+  "is my information safe",
+  "do you share my data",
+  "where does my data go",
+  "who has access to this",
+  "is my money information private",
+]
+
+[[known]]
+ask = "Is hosted AI on?"
+like = [
+  "why cant you answer that",
+  "why are your answers so limited",
+  "are you using ai right now",
+  "how do i get smarter answers",
+  "can you use a better model",
+  "why dont you know",
+  "are you connected to ai",
+  "is the ai working",
+  "why do you keep saying that",
+  "are you smart",
+]
+
+# Not questions for Kosh. A close match here means nothing should be guessed.
+[[known]]
+ask = ""
+like = [
+  "whats the capital of france",
+  "tell me a joke",
+  "write a poem about the sea",
+  "write a haiku about saving",
+  "what is the weather today",
+  "who won the cricket match",
+  "translate this into hindi",
+  "what is two plus two",
+  "help me with my homework",
+  "write some python code",
+  "give me a recipe for dinner",
+  "what time is it",
+  "who is the prime minister",
+  "recommend a film",
+  "how do i file my taxes",
+  "can i retire early",
+  "explain quantum physics",
+  "should i get married",
+  "which phone should i buy",
+  "write an email to my boss",
+  "what is the meaning of life",
+  "tell me a story",
+  "sing me a song",
+  "what should i eat",
+  "how tall is mount everest",
+  "play some music",
+  "set an alarm",
+  "what is the latest news",
+  "who won the election",
+  "how do i cook rice",
+  "plan my holiday",
+  "is it going to rain",
+  "fix my computer",
+  "what day is it tomorrow",
+  "how do i lose weight",
+]

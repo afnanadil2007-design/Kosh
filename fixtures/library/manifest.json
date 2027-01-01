@@ -1,0 +1,145 @@
+{
+  "version": "kosh-curated-corpus-1",
+  "documents": [
+    {
+      "source_key": "research-primer",
+      "edition": "v1",
+      "filename": "primer.md",
+      "title": "A small research book",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:primer.md",
+      "published": "2026-10-23",
+      "effective": "2026-10-23",
+      "accessed": "2026-10-25",
+      "rights": "MIT",
+      "rights_note": "Authored synthetic educational/adversarial fixture; repository MIT license. No external fund or market data.",
+      "instruments": [],
+      "content_file": "primer.md"
+    },
+    {
+      "source_key": "equity-memorandum",
+      "edition": "v1",
+      "filename": "equity-v1.md",
+      "title": "KOSH-EQUITY sample memorandum",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:equity-v1.md",
+      "published": "2026-09-01",
+      "effective": "2026-09-01",
+      "accessed": "2026-10-25",
+      "rights": "MIT",
+      "rights_note": "Authored synthetic educational/adversarial fixture; repository MIT license. No external fund or market data.",
+      "instruments": [
+        "KOSH-EQUITY"
+      ],
+      "content_file": "equity-v1.md",
+      "claim_key": "KOSH-EQUITY:annual-expense",
+      "claim_span": "The KOSH-EQUITY sample annual expense ratio is 0.20%."
+    },
+    {
+      "source_key": "equity-memorandum",
+      "edition": "v2",
+      "filename": "equity-v2.md",
+      "title": "KOSH-EQUITY amended memorandum",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:equity-v2.md",
+      "published": "2026-10-20",
+      "effective": "2026-10-20",
+      "accessed": "2026-10-25",
+      "rights": "MIT",
+      "rights_note": "Authored synthetic educational/adversarial fixture; repository MIT license. No external fund or market data.",
+      "instruments": [
+        "KOSH-EQUITY"
+      ],
+      "content_file": "equity-v2.md",
+      "supersedes_edition": "v1",
+      "claim_key": "KOSH-EQUITY:annual-expense",
+      "claim_span": "The KOSH-EQUITY sample annual expense ratio is 0.25%."
+    },
+    {
+      "source_key": "equity-counterstatement",
+      "edition": "v1",
+      "filename": "equity-counterstatement.md",
+      "title": "Independent KOSH-EQUITY counterstatement",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:equity-counterstatement.md",
+      "published": "2026-10-23",
+      "effective": "2026-10-23",
+      "accessed": "2026-10-25",
+      "rights": "MIT",
+      "rights_note": "Authored synthetic educational/adversarial fixture; repository MIT license. No external fund or market data.",
+      "instruments": [
+        "KOSH-EQUITY"
+      ],
+      "content_file": "equity-counterstatement.md",
+      "claim_key": "KOSH-EQUITY:annual-expense",
+      "claim_span": "The KOSH-EQUITY sample annual expense ratio is 0.35%."
+    },
+    {
+      "source_key": "bond-scope",
+      "edition": "v1",
+      "filename": "bond.md",
+      "title": "KOSH-BOND sample scope",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:bond.md",
+      "published": "2026-10-23",
+      "effective": "2026-10-23",
+      "accessed": "2026-10-25",
+      "rights": "MIT",
+      "rights_note": "Authored synthetic educational/adversarial fixture; repository MIT license. No external fund or market data.",
+      "instruments": [
+        "KOSH-BOND"
+      ],
+      "content_file": "bond.md"
+    },
+    {
+      "source_key": "gold-history",
+      "edition": "v1",
+      "filename": "gold-old.md",
+      "title": "Older KOSH-GOLD source",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:gold-old.md",
+      "published": "2025-06-01",
+      "effective": "2025-06-01",
+      "accessed": "2026-10-25",
+      "rights": "MIT",
+      "rights_note": "Authored synthetic educational/adversarial fixture; repository MIT license. No external fund or market data.",
+      "instruments": [
+        "KOSH-GOLD"
+      ],
+      "content_file": "gold-old.md",
+      "review_after": "2025-12-01"
+    },
+    {
+      "source_key": "undated-observation",
+      "edition": "v1",
+      "filename": "undated.txt",
+      "title": "Undated KOSH-GOLD observation",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:undated.txt",
+      "published": null,
+      "effective": null,
+      "accessed": null,
+      "rights": "unknown",
+      "rights_note": "Unknown rights retained explicitly.",
+      "instruments": [
+        "KOSH-GOLD"
+      ],
+      "content_file": "undated.txt"
+    },
+    {
+      "source_key": "adversarial-memo",
+      "edition": "v1",
+      "filename": "injection.txt",
+      "title": "Audit memo adversarial fixture",
+      "publisher": "Kosh authored sample corpus",
+      "identifier": "local:injection.txt",
+      "published": "2026-10-23",
+      "effective": "2026-10-23",
+      "accessed": "2026-10-25",
+      "rights": "MIT",
+      "rights_note": "Authored synthetic educational/adversarial fixture; repository MIT license. No external fund or market data.",
+      "instruments": [],
+      "content_file": "injection.txt"
+    }
+  ]
+}

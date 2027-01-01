@@ -1,0 +1,5 @@
+version,date,kind,instrument,value,currency
+kosh-snapshot-v1,2026-10-23,cash,,123285,INR
+kosh-snapshot-v1,2026-10-23,holding,KOSH-EQUITY,180,INR
+kosh-snapshot-v1,2026-10-23,holding,KOSH-BOND,300,INR
+kosh-snapshot-v1,2026-10-23,holding,KOSH-GOLD,20,INR

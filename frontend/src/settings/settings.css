@@ -1,0 +1,89 @@
+.settings {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.settings-side {
+  display: grid;
+  gap: 20px;
+}
+.answers-form > header {
+  display: grid;
+  gap: 6px;
+}
+.settings-rows > * {
+  padding: 18px 0;
+}
+.settings-rows > :last-child {
+  padding-bottom: 0;
+}
+/* Stays in reach while the changed answer may be far above it. */
+.save-bar {
+  position: sticky;
+  z-index: 2;
+  bottom: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border: 1px solid var(--accent-line);
+  border-radius: 14px;
+  background: var(--s2);
+  box-shadow: var(--specular);
+  animation: arrive var(--mid) var(--ease);
+}
+.save-bar dl {
+  display: grid;
+  flex: 1 1 240px;
+  gap: 4px;
+  max-height: 9em;
+  overflow: auto;
+  font-size: 14px;
+}
+.save-bar dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+}
+.save-bar dt {
+  color: var(--ink-2);
+}
+.save-bar dd {
+  overflow-wrap: anywhere;
+}
+.settings .plain {
+  display: grid;
+  gap: 6px;
+  padding-left: 18px;
+}
+.settings .memory-history {
+  gap: 0;
+  padding: 0;
+  list-style: none;
+}
+.memory-history li {
+  padding: 10px 0;
+  font-size: 14px;
+}
+.memory-history p {
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+.ticks {
+  border: 0;
+}
+.ticks .tick {
+  min-height: 28px;
+  color: var(--ink);
+}
+.ticks small {
+  color: var(--ink-3);
+}
+@container page (max-width: 820px) {
+  .settings {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

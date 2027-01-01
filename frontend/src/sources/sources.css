@@ -1,0 +1,175 @@
+.sources-page {
+  display: grid;
+  gap: 20px;
+}
+.first-document {
+  max-width: 720px;
+}
+/* Typing records in ------------------------------------------------------- */
+.entries {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+.entries > legend {
+  margin-bottom: 8px;
+}
+.entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) minmax(0, 1fr) 36px;
+  gap: 12px;
+  align-items: start;
+  width: 100%;
+}
+.entry .icon-button {
+  margin-top: 28px;
+}
+.template {
+  justify-self: start;
+}
+.brief-field {
+  max-width: 240px;
+}
+.column-guide {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.column-guide > div {
+  display: grid;
+  grid-template-columns: minmax(0, 130px) minmax(0, 1fr);
+  gap: 4px 14px;
+  font-size: 14px;
+}
+.column-guide dd {
+  color: var(--ink-2);
+}
+/* Lists ------------------------------------------------------------------- */
+.source > summary > span {
+  display: grid;
+  gap: 2px;
+}
+.source > summary small {
+  font-weight: 400;
+}
+.source[open] > summary {
+  margin-bottom: 14px;
+}
+.source {
+  padding: 4px 0;
+}
+.source > p {
+  margin-top: 10px;
+}
+.gaps li,
+.documents li,
+.articles li {
+  padding: 12px 0;
+}
+.gaps li:first-child,
+.documents li:first-child,
+.articles li:first-child {
+  padding-top: 0;
+}
+.articles li {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+.articles a {
+  font-weight: 600;
+  text-decoration: none;
+}
+.articles a:hover {
+  text-decoration: underline;
+}
+.article-foot {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+}
+.article-foot summary {
+  min-height: 32px;
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.article-foot .text-button {
+  flex: none;
+}
+.passage {
+  display: grid;
+  gap: 6px;
+  padding: 14px 0;
+}
+.command {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--s3);
+  overflow-wrap: anywhere;
+}
+.finder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+@container page (max-width: 560px) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+  .entry > :first-child {
+    grid-column: 1 / -1;
+    padding-right: 44px;
+  }
+  .entry .icon-button {
+    position: absolute;
+    top: 6px;
+    right: 0;
+    margin: 0;
+  }
+  .column-guide > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* On a phone each record is its name, then only the figures it has. */
+@media (max-width: 560px) {
+  .records thead {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+  }
+  .records tbody {
+    display: block;
+  }
+  .records tbody tr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+  }
+  .records tbody th {
+    flex: 1 0 100%;
+    padding: 0;
+    border: 0;
+  }
+  .records tbody td {
+    padding: 0;
+    border: 0;
+  }
+  .records tbody td:empty {
+    display: none;
+  }
+  .records tbody td::before {
+    margin-right: 6px;
+    color: var(--ink-3);
+    content: attr(data-label);
+  }
+}

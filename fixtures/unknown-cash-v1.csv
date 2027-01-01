@@ -1,0 +1,2 @@
+version,event_id,date,type,instrument,quantity,amount,fee,currency,basis,corrects
+kosh-statement-v1,unknown-cash,2026-10-23,opening_cash,,,,0,INR,,

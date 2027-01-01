@@ -1,0 +1,9 @@
+version,event_id,date,type,instrument,quantity,amount,fee,currency,basis,corrects
+kosh-statement-v1,opening,2026-09-01,opening_cash,,,250000,0,INR,,
+kosh-statement-v1,equity-buy,2026-09-02,purchase,KOSH-EQUITY,200,120000,60,INR,,
+kosh-statement-v1,bond-buy,2026-09-03,purchase,KOSH-BOND,300,30000,15,INR,,
+kosh-statement-v1,gold-buy,2026-09-04,purchase,KOSH-GOLD,20,15000,10,INR,,
+kosh-statement-v1,cash-in,2026-10-01,deposit,,,25000,0,INR,,
+kosh-statement-v1,income,2026-10-12,distribution,,,820,0,INR,,
+kosh-statement-v1,custody,2026-10-15,fee,,,35,0,INR,,
+kosh-statement-v1,equity-sale,2026-10-23,sale,KOSH-EQUITY,20,12600,15,INR,,

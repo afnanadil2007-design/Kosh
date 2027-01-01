@@ -1,0 +1,222 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 400 15px/1.5 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+dl,
+dd,
+ul,
+ol,
+figure,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+fieldset {
+  border: 0;
+  min-width: 0;
+}
+legend {
+  padding: 0;
+}
+h1 {
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: 17px;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+h3 {
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+h4 {
+  font-size: 14px;
+  font-weight: 600;
+}
+small,
+.small {
+  font-size: 13px;
+  line-height: 1.45;
+}
+.muted,
+small {
+  color: var(--ink-2);
+}
+.quiet {
+  color: var(--ink-3);
+}
+a {
+  color: var(--accent-ink);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+a:hover {
+  color: var(--accent-hover);
+}
+strong {
+  font-weight: 600;
+}
+.num,
+output {
+  font-variant-numeric: tabular-nums;
+}
+/* On a phone a name keeps room for its words, and the table scrolls inside its panel. */
+@media (max-width: 560px) {
+  th[scope="row"] {
+    min-width: 92px;
+  }
+  td.num,
+  th.num {
+    padding-inline: 6px;
+  }
+}
+/* An amount never breaks between its digits. */
+td.num,
+th.num {
+  white-space: nowrap;
+}
+p,
+li,
+dd {
+  overflow-wrap: anywhere;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+a,
+button,
+summary,
+label {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 2px solid var(--plan);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+main:focus-visible,
+[tabindex="-1"]:focus-visible {
+  outline: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  z-index: 60;
+  top: 8px;
+  left: 8px;
+  padding: 10px 14px;
+  border-radius: var(--r-s);
+  background: var(--accent);
+  color: var(--on-accent);
+  transform: translateY(-200%);
+}
+.skip:focus {
+  color: var(--on-accent);
+  transform: none;
+}
+/* Changing theme fades the whole page once. */
+::view-transition-group(root) {
+  animation-duration: var(--fast);
+}
+[hidden] {
+  display: none !important;
+}
+::selection {
+  background: var(--plan);
+  color: var(--on-plan);
+}
+* {
+  scrollbar-color: var(--track) transparent;
+}
+.unbroken {
+  white-space: nowrap;
+}
+/* Used for one second or two when the assistant points at a control. */
+[data-spotlight] {
+  border-radius: var(--r-l);
+  outline: 2px solid transparent;
+  animation:
+    spotlight 2.4s linear,
+    halo 2.4s linear;
+}
+/* A single field has no padding of its own, so its ring stands clear of the label. */
+[data-field][data-spotlight] {
+  border-radius: var(--r-s);
+  outline-offset: 8px;
+  animation-name: spotlight;
+}
+@keyframes spotlight {
+  0%,
+  86% {
+    outline-color: var(--plan);
+  }
+}
+@keyframes halo {
+  0%,
+  86% {
+    box-shadow: 0 0 0 8px var(--plan-soft);
+  }
+  100% {
+    box-shadow: 0 0 0 8px transparent;
+  }
+}
+/* Windows high contrast removes backgrounds. In these marks the colour is the data, so it stays. */
+@media (forced-colors: active) {
+  .key,
+  .strip,
+  .move-track,
+  .holding-bar,
+  .rank-bar,
+  .bar-line,
+  .bar-mark,
+  .fill-cells,
+  .goal-track,
+  .prism,
+  .status-dot {
+    forced-color-adjust: none;
+  }
+}

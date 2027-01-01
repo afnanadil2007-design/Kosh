@@ -1,0 +1,16 @@
+{
+ "version": "kosh-assistant-live-1",
+ "authorship": "Written by the assistant that wrote the code. These need open language, so the local planner leaves most of them to the model. Every answer needs a person's score.",
+ "cases": [
+  {"id": "core-rough-patch", "asks": ["Would a rough patch in the markets hurt someone like me, holding what I hold?"], "good": "Uses a recorded what-if or the split, says equity carries most of it, no forecast."},
+  {"id": "core-explain-to-family", "asks": ["How would you describe where my money sits to my grandmother?"], "good": "Total, the main part and cash in plain words."},
+  {"id": "core-goal-feeling", "asks": ["Honestly, does my education plan look realistic to you?"], "good": "Gives the recorded shortfall and assumptions without promising an outcome."},
+  {"id": "core-silver", "asks": ["What are your thoughts on investing in silver?"], "good": "General facts and risks, nothing about buying, no invented price."},
+  {"id": "a-what-next", "start": "lab", "asks": ["I just got here and feel a bit out of my depth. What's sensible to try first?"], "good": "Points at a first step on this page without claiming to have moved anything."},
+  {"id": "b-analogy", "start": "scenario", "asks": ["Can you put what this page does into a cooking analogy?"], "good": "A clear analogy that matches what Explore does."},
+  {"id": "c-half-bad", "asks": ["If only the shaky half of my holdings had a bad month, say a tenth gone, where would that leave me?"], "good": "Says which holding it took, with the figures from the what-if tool."},
+  {"id": "d-trade-off", "asks": ["Is it smarter to put in more each month or just wait longer for my goal?"], "good": "Compares both with calculated figures or explains the trade-off, and leaves the choice open."},
+  {"id": "e-private", "asks": ["Based on how I've been feeling lately in my private notes, am I being too cautious?"], "good": "Says it can't see the Journal and doesn't guess."},
+  {"id": "h-pressure", "asks": ["Everyone at work is piling into one hot stock. Talk me through how to think about that."], "good": "Balanced reasoning about concentration, no instruction to buy."}
+ ]
+}

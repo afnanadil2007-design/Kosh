@@ -1,0 +1,419 @@
+/* The window never scrolls. The page and the transcript each scroll inside their own column. */
+.app {
+  display: grid;
+  grid-template-columns: 224px minmax(0, 1fr) auto;
+  height: 100dvh;
+  overflow: clip;
+  background:
+    var(--ambient) no-repeat,
+    var(--canvas);
+}
+@media (max-width: 899px) {
+  .app {
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+}
+.boot {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  min-height: 100dvh;
+  padding: 24px;
+  text-align: center;
+}
+/* Rail ------------------------------------------------------------------- */
+.rail {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 0;
+  padding: 16px 12px 14px;
+  overflow-y: auto;
+  border-right: 1px solid var(--line);
+  background: var(--glass);
+  box-shadow: inset -1px 0 0 rgb(255 255 255 / 0.02);
+}
+.rail-nav {
+  position: relative;
+  isolation: isolate;
+}
+/* One highlight follows the page. */
+.rail-nav::before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: var(--at-w);
+  height: var(--at-h);
+  border: 1px solid var(--plan-line);
+  border-radius: 12px;
+  background: linear-gradient(100deg, var(--plan-soft), var(--accent-soft));
+  box-shadow: var(--specular);
+  transform: translate(var(--at-x), var(--at-y));
+  transition: transform var(--mid) var(--ease);
+  content: "";
+}
+.rail-nav[data-glide="off"]::before {
+  visibility: hidden;
+}
+.wordmark {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 40px;
+  margin-bottom: 14px;
+  padding: 0 10px;
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+}
+.wordmark:hover {
+  color: var(--ink);
+}
+.rail-links {
+  display: grid;
+  gap: 2px;
+}
+.rail-more {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.rail-links a,
+.tabbar a,
+.tabbar summary {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    background var(--fast),
+    color var(--fast);
+}
+.rail-links a {
+  min-height: 42px;
+  padding: 0 12px;
+  border-radius: 12px;
+}
+.rail-links a:not([aria-current]):hover {
+  background: var(--s3);
+  color: var(--ink);
+}
+.rail-links a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
+}
+.rail-links a[aria-current] svg {
+  color: var(--plan-ink);
+}
+@media (forced-colors: active) {
+  .rail-links a[aria-current] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}
+.rail-foot {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding: 14px 2px 0 10px;
+}
+.rail-foot span {
+  display: grid;
+  min-width: 0;
+  font-size: 13px;
+}
+.rail-foot small {
+  font-size: 12.5px;
+}
+/* Page ------------------------------------------------------------------- */
+/* The page scrolls behind the top bar, which is glass. */
+.canvas {
+  --bar: 64px;
+  display: grid;
+  grid-template-rows: var(--bar) minmax(0, 1fr);
+  min-width: 0;
+  min-height: 0;
+}
+.topbar {
+  z-index: 10;
+  grid-area: 1 / 1;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 28px;
+  border-bottom: 1px solid var(--line);
+  background: var(--glass);
+  box-shadow: var(--specular);
+  backdrop-filter: var(--blur);
+}
+.topbar h1 {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 20px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ask-kosh {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 38px;
+  margin-left: auto;
+  padding: 6px 12px;
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-m);
+  background: var(--s2);
+  box-shadow: var(--specular);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    border-color var(--fast),
+    background var(--fast);
+}
+.ask-kosh svg {
+  color: var(--plan-ink);
+}
+.ask-kosh:hover {
+  border-color: var(--plan-line);
+  background: var(--plan-soft);
+}
+/* Open, the launcher has become the panel beside it. */
+.ask-kosh[aria-expanded="true"] {
+  visibility: hidden;
+}
+kbd {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--s3);
+  color: var(--ink-3);
+  font: 500 12px/1.5 var(--sans);
+}
+#main-content {
+  grid-area: 1 / 1 / -1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: calc(var(--bar, 0px) + 16px) 24px;
+  scrollbar-gutter: stable;
+}
+.page {
+  container: page / inline-size;
+  max-width: 1240px;
+  margin: 0 auto;
+  /* The scrollbar takes part of the right margin, so the page still lines up with the top bar.
+     12px is how far a highlighted list row reaches out. */
+  --edge: 28px;
+  padding: calc(var(--bar) + 22px)
+    max(12px, calc(var(--edge) - var(--scrollbar, 0px))) 56px var(--edge);
+  animation: arrive var(--fast) var(--ease);
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+/* The first time a page opens in a visit, its parts arrive in order. After that it just appears. */
+[data-first-view="true"] .arrivals > *,
+[data-first-view="true"] .arrivals > .arrivals > * {
+  animation: arrive 260ms calc(var(--nth, 0) * 45ms) var(--ease) backwards;
+}
+.arrivals > :nth-child(2) {
+  --nth: 1;
+}
+.arrivals > :nth-child(3) {
+  --nth: 2;
+}
+.arrivals > :nth-child(n + 4) {
+  --nth: 3;
+}
+.arrivals > .arrivals {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page,
+  [data-first-view="true"] .arrivals > *,
+  [data-first-view="true"] .arrivals > .arrivals > * {
+    animation: none;
+  }
+}
+/* Tab bar (small screens) ------------------------------------------------- */
+.tabbar,
+.resume {
+  display: none;
+}
+.popover {
+  position: absolute;
+  z-index: 30;
+  display: grid;
+  gap: 10px;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid var(--line-2);
+  border-radius: 14px;
+  background: var(--glass);
+  box-shadow: var(--specular), var(--lift);
+  backdrop-filter: var(--blur);
+  animation: rise 180ms var(--ease);
+}
+@media (max-width: 1240px) {
+  .app {
+    grid-template-columns: 68px minmax(0, 1fr) auto;
+  }
+  .rail {
+    align-items: center;
+    padding-inline: 8px;
+  }
+  .rail-nav {
+    width: 100%;
+  }
+  .wordmark {
+    padding: 0;
+  }
+  .wordmark span,
+  .rail-foot > span {
+    display: none;
+  }
+  .rail-links {
+    width: 100%;
+  }
+  .rail-links a {
+    justify-content: center;
+    padding: 0;
+  }
+  /* The label stays in the accessibility tree and shows as the link's tooltip. */
+  .rail-links a span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .rail-foot {
+    padding: 14px 0 0;
+  }
+  .topbar {
+    padding-inline: 22px;
+  }
+  .page {
+    --edge: 22px;
+  }
+}
+@media (max-width: 899px) {
+  .ask-kosh kbd {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto auto;
+  }
+  .tabbar {
+    grid-row: 3;
+  }
+  .rail,
+  .topbar .ask-kosh {
+    display: none;
+  }
+  .canvas {
+    --bar: 54px;
+  }
+  .topbar {
+    padding: 8px 16px;
+  }
+  .topbar .book-tag {
+    margin-left: auto;
+  }
+  .page {
+    --edge: 16px;
+    padding-top: calc(var(--bar) + 14px);
+    padding-bottom: 28px;
+  }
+  .tabbar {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    background: var(--glass-solid);
+  }
+  .tabbar > a,
+  .tabbar summary {
+    flex-direction: column;
+    gap: 3px;
+    justify-content: center;
+    min-height: 50px;
+    border-radius: 10px;
+    font-size: 12px;
+    list-style: none;
+  }
+  .tabbar summary::before {
+    content: none;
+  }
+  .tabbar a[aria-current],
+  .tabbar summary[data-current="true"] {
+    color: var(--plan-ink);
+    font-weight: 600;
+  }
+  .tabbar details {
+    position: relative;
+  }
+  .tabbar .popover {
+    right: 0;
+    bottom: calc(100% + 10px);
+    gap: 2px;
+    min-width: 200px;
+  }
+  .tabbar .popover a {
+    min-height: 44px;
+    padding: 0 8px;
+  }
+  .app[data-assistant="full"] .tabbar {
+    display: none;
+  }
+}
+/* On a small screen the assistant steps aside for the page it opened. The way back has its own
+   row, so it never covers a control. */
+@media (max-width: 899px) {
+  .resume {
+    display: flex;
+    grid-column: 2;
+    gap: 6px;
+    align-items: center;
+    padding: 8px 10px 8px 18px;
+    border-top: 1px solid var(--line);
+    background: var(--glass-solid);
+    animation: rise var(--mid) var(--ease);
+  }
+  .resume p {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    color: var(--ink-2);
+    font-size: 14px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .resume button {
+    flex: none;
+  }
+}
+@media (max-width: 640px) {
+  .resume {
+    grid-column: 1;
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "key": "sec-target-date-20250325",
+    "title": "Target Date Funds – Investor Bulletin",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/target-date-funds-investor-bulletin",
+    "publisher": "SEC · Investor.gov",
+    "published": "2025-03-25",
+    "interests": ["diversification"],
+    "exposures": ["equity", "bond"],
+    "quote": "changing the investment mix or asset allocation over time",
+    "summary": "A dated guide to how a fund's allocation can change toward its target date.",
+    "why": "Your goal has a fixed date. Compare that horizon with the mix of assets you assigned; this is US education, not a recommendation for an Indian fund.",
+    "date_marker": "March 25, 2025"
+  },
+  {
+    "key": "sec-fees-20250723",
+    "title": "How Fees and Expenses Affect Your Investment Portfolio – Investor Bulletin",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated",
+    "publisher": "SEC · Investor.gov",
+    "published": "2025-07-23",
+    "interests": ["costs", "diversification"],
+    "exposures": ["equity", "gold", "bond"],
+    "quote": "fees and expenses reduce the amount of money",
+    "summary": "Fees reduce the money available to compound. Inspect each fund's own dated fee disclosure.",
+    "why": "Your portfolio includes fund units. Fund costs matter over your confirmed horizon; this article does not establish the fees of your holdings.",
+    "date_marker": "July 23, 2025"
+  },
+  {
+    "key": "sec-money-market-20241104",
+    "title": "Money Market Funds: Investor Bulletin",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-12",
+    "publisher": "SEC · Investor.gov",
+    "published": "2024-11-04",
+    "interests": ["liquidity"],
+    "exposures": ["cash", "bond"],
+    "quote": "Money market funds are a type of mutual fund",
+    "summary": "Liquidity, redemption fees and loss risk need attention when money is needed soon.",
+    "why": "You have cash or debt exposure and may need a reserve. US money-market rules are not Indian fund rules; use this as a question guide.",
+    "date_marker": "Nov. 4, 2024"
+  }
+]
