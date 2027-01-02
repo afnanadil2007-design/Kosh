@@ -6,6 +6,15 @@ It is for learning. It gives no investment advice and never places a real order.
 
 ![Overview with the assistant working out a 10% fall in a fictional book](docs/guide/overview.png)
 
+## Videos
+
+| Video | Link |
+| --- | --- |
+| Overview, under 2 minutes | [Watch on Google Drive](https://drive.google.com/file/d/17YL0RxsaAsXaES17KrtCULujuCGT_ycl/view) |
+| Technical walkthrough, about 6½ minutes | [Watch on Google Drive](https://drive.google.com/file/d/10HC84rG3WRVBCygoMFpReqZ5fggP9cFa/view) |
+
+There is also a [Kosh case study](https://afnanadil.framer.website/work/kosh) in [my portfolio](https://afnanadil.framer.website/).
+
 ## What it's built with
 
 | Part | Technology |
